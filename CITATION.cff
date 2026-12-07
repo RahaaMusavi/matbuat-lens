@@ -1,0 +1,12 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Matbu'atLens: Historical New Persian OCR Post-Correction"
+version: 1.0.0
+date-released: 2026-12-07
+url: "https://github.com/RahaaMusavi/matbuat-lens"
+authors:
+  - family-names: "Musavi"
+    given-names: "Seyyedehfatemeh (Raha)"
+    orcid: "https://orcid.org/0000-0001-8688-3892"
+  - family-names: "Moghimizadeh"
+    given-names: "Mohammad Mehdi"
