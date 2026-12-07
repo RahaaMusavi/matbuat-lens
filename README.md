@@ -53,3 +53,8 @@ python -m app.main
 python -m pytest -v
 python -m src.evaluate
 ```
+## Acknowledgments
+
+This project was developed in collaboration with **Dr. Mohammad Mehdi Moghimizadeh**, whose expertise in Qajar-era Persian periodicals, historical press orthography, and archival sources informed the philological design, gold-standard benchmark curation, and error taxonomy of **Matbu'atLens**.
+
+Gemini AI was used as a development aid for code editing and debugging.
