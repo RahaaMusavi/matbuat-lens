@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "RULE-001",
+    "category": "orthography_rule",
+    "term_or_rule": "Preservation of Historical ط/ت and ص/س in Diplomatic Edition",
+    "explanation": "Keep historical spellings like طهران, اطاق, طوس, and شصت intact in the diplomatic edition, while modernizing them to تهران, اتاق, توس in the normalized edition."
+  },
+  {
+    "source_id": "RULE-002",
+    "category": "orthography_rule",
+    "term_or_rule": "ZWNJ (Nim-fasele) for Verbal Prefixes می‌ and نمی‌",
+    "explanation": "In the normalized modern edition, insert ZWNJ (U+200C) between می/نمی and the verb stem (e.g., میشود -> می‌شود). Keep space or joined form as printed in the diplomatic edition."
+  },
+  {
+    "source_id": "RULE-003",
+    "category": "orthography_rule",
+    "term_or_rule": "ZWNJ (Nim-fasele) for Plural Suffix ها and Compound Nouns",
+    "explanation": "Insert ZWNJ before plural ها (کتابها -> کتاب‌ها) and in compound nouns (کتابخانه or کتاب‌خانه) in the normalized modern edition."
+  },
+  {
+    "source_id": "RULE-004",
+    "category": "orthography_rule",
+    "term_or_rule": "Persian Four-Letter Restoration (پ چ ژ گ)",
+    "explanation": "Historical lithography and Arabic-trained OCR models frequently collapse پ->ب, چ->ج, ژ->ز, and گ->ک (e.g., 8ردید or کردید for گردید). Restore پ چ ژ گ in both editions."
+  },
+  {
+    "source_id": "RULE-005",
+    "category": "orthography_rule",
+    "term_or_rule": "Final Kaf and Yeh Normalization (ک / ی)",
+    "explanation": "Normalize Arabic variants ك (U+0643) and ي (U+064A) to standard Persian ک (U+06A9) and ی (U+06CC) in the normalized edition."
+  },
+  {
+    "source_id": "RULE-006",
+    "category": "orthography_rule",
+    "term_or_rule": "Safe Abstention on Damaged or Ambiguous Spans",
+    "explanation": "If a corrupted token cannot be unambiguously resolved using lexicon context and visual dot geometry, enclose the best candidate in [uncertain: ...] rather than silently guessing."
+  }
+]

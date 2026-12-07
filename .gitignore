@@ -1,0 +1,17 @@
+﻿# Secrets & environment
+.env
+.env.*
+*.key
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.gradio/
+
+# Keep unpublished archival scan PDFs out of Git
+*.pdf
+
+*.egg-info/

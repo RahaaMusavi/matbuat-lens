@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "LEX-001",
+    "category": "lexicon",
+    "term_or_rule": "مجلس شورای ملی",
+    "explanation": "National Consultative Assembly (founded 1906). Frequently misread by OCR as محلس سورای ملی due to dot confusion on ج/ح and ش/س."
+  },
+  {
+    "source_id": "LEX-002",
+    "category": "lexicon",
+    "term_or_rule": "طهران / دارالخلافه طهران",
+    "explanation": "Historical spelling of Tehran with ط in Qajar and early Pahlavi periodicals; often paired with the epithet Dar al-Khelafeh."
+  },
+  {
+    "source_id": "LEX-003",
+    "category": "lexicon",
+    "term_or_rule": "مشروطه / مشروطیت",
+    "explanation": "Constitutionalism / Constitutional movement (1905-1911). Common OCR errors include مسروطه or مشروظه."
+  },
+  {
+    "source_id": "LEX-004",
+    "category": "lexicon",
+    "term_or_rule": "بلدیه / نظمیه / عدلیه",
+    "explanation": "Qajar and early Pahlavi administrative institutions: Municipality (Baladiyeh), Police (Nazmiyeh), and Ministry of Justice (Adliyeh)."
+  },
+  {
+    "source_id": "LEX-005",
+    "category": "lexicon",
+    "term_or_rule": "میرزا / مستوفی / وزیر مختار",
+    "explanation": "Historical bureaucratic and honorific titles frequently appearing in late 19th- and early 20th-century Persian newspapers."
+  },
+  {
+    "source_id": "LEX-006",
+    "category": "lexicon",
+    "term_or_rule": "مطبعه / روزنامه / جریده",
+    "explanation": "Printing house (Matbaeh), newspaper (Ruznameh), and periodical/gazette (Jarideh). Common OCR error: حریره for جریده."
+  },
+  {
+    "source_id": "LEX-007",
+    "category": "lexicon",
+    "term_or_rule": "وزارت معارف و اوقاف و صنایع مستظرفه",
+    "explanation": "Ministry of Education, Endowments, and Fine Arts in early 20th-century Iran."
+  },
+  {
+    "source_id": "LEX-008",
+    "category": "lexicon",
+    "term_or_rule": "تشكیل گردید / منعقد شد",
+    "explanation": "Standard formal journalistic verb phrases meaning convened or was established in parliamentary and court reporting."
+  }
+]

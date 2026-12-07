@@ -1,0 +1,23 @@
+[project]
+name = "matbuat-lens"
+version = "0.1.0"
+description = "Historical New Persian OCR Post-Correction & Archive Explorer"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "gradio>=5.0.0",
+    "pydantic>=2.9.0",
+    "openai>=1.55.0",
+    "paddleocr>=2.9.0",
+    "paddlepaddle>=2.6.0",
+    "opencv-python-headless>=4.10.0",
+    "pillow>=11.0.0",
+    "scikit-learn>=1.5.0",
+    "lightgbm>=4.5.0",
+    "rank-bm25>=0.2.2",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "jiwer>=3.0.4",
+    "python-dotenv>=1.0.1",
+]
